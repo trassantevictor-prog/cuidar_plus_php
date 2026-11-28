@@ -93,6 +93,7 @@ include __DIR__ . '/includes/header.php'; ?>
 <button class="w-full min-h-[52px] bg-primary-container text-on-primary font-label-lg text-label-lg rounded-[14px] shadow-sm flex items-center justify-center gap-space-xs transition-all duration-150 active:scale-[0.98] active:bg-primary" id="submitButton" type="submit">
 <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
 <span>Entrar no Cuidar+</span>
+<a href="cadastro-cuidadora.php" class="text-center text-sm font-semibold text-primary py-1">Não tem conta? Criar acesso</a>
 <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
 </button>
 </form>
@@ -214,17 +215,38 @@ include __DIR__ . '/includes/header.php'; ?>
     showToast('Atendimento rápido via WhatsApp à cuidadora ativado.', 'chat');
   }
 
-  function handleLoginSubmit() {
-    const btn = document.getElementById('submitButton');
-    const originalText = btn.innerHTML;
-    btn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[22px]">progress_activity</span><span>Acessando...</span>';
-    btn.setAttribute('disabled', 'true');
+  async function handleLoginSubmit() {
+  const btn = document.getElementById('submitButton');
+  const emailField = document.getElementById('emailInput') || document.getElementById('email');
+  const passField  = document.getElementById('passwordInput');
+  const originalText = btn.innerHTML;
+  btn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[22px]">progress_activity</span><span>Acessando...</span>';
+  btn.setAttribute('disabled', 'true');
 
-    setTimeout(() => {
+  try {
+    const resp = await fetch('api/login.php', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: emailField ? emailField.value.trim() : '',
+        password: passField ? passField.value : ''
+      })
+    });
+    const data = await resp.json();
+
+    if (resp.ok && data.ok) {
+      showToast('Bem-vinda de volta, ' + data.nome + '!', 'sentiment_very_satisfied');
+      setTimeout(() => { window.location.href = 'index.php'; }, 900);
+    } else {
       btn.innerHTML = originalText;
       btn.removeAttribute('disabled');
-      showToast('Bem-vinda de volta ao cuidado das crianças!', 'sentiment_very_satisfied');
-    }, 1200);
+      showToast(data.erro || 'E-mail ou senha invalidos.', 'error');
+    }
+  } catch (e) {
+    btn.innerHTML = originalText;
+    btn.removeAttribute('disabled');
+    showToast('Nao foi possivel conectar. Tente novamente.', 'wifi_off');
   }
+}
 </script></main>
 <?php include __DIR__ . '/includes/footer.php'; ?>
