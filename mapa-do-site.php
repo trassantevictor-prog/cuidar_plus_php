@@ -18,7 +18,7 @@ sort($paginas);
     $nome = basename($caminho);
     if ($nome === 'mapa-do-site.php') continue;
 ?>
-  <li><a href="<?= htmlspecialchars($nome) ?>"><?= htmlspecialchars($nome) ?></a></li>
+  <li><a href="<?php echo htmlspecialchars($nome); ?>"><?php echo htmlspecialchars($nome); ?></a></li>
 <?php endforeach; ?>
 </ul>
 <p><small><a href="painel-inicio-mobile.php">Voltar ao painel inicial</a></small></p>

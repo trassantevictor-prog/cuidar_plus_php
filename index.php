@@ -40,11 +40,11 @@ $itens = [
   </div>
   <nav class="grade">
   <?php foreach ($itens as $i): ?>
-    <a class="cartao" href="<​?= htmlspecialchars($i['url']) ?>">
-      <span class="icone"><?= $i['icone'] ?></span>
+    <a class="cartao" href="<?php echo htmlspecialchars($i['url']); ?>">
+      <span class="icone"><?php echo $i['icone']; ?></span>
       <span>
-        <span class="titulo"><?= htmlspecialchars($i['titulo']) ?></span>
-        <span class="desc" style="display:block"><?= htmlspecialchars($i['desc']) ?></span>
+        <span class="titulo"><?php echo htmlspecialchars($i['titulo']); ?></span>
+        <span class="desc" style="display:block"><?php echo htmlspecialchars($i['desc']); ?></span>
       </span>
     </a>
   <?php endforeach; ?>

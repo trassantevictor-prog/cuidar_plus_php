@@ -7,7 +7,7 @@ $pageHead  = $pageHead ?? '';
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?></title>
+<title><?php echo htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8'); ?></title>
 <link rel="icon" type="image/png" href="assets/logo-cuidar-mais.png"/>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -28,6 +28,6 @@ tailwind.config = {
   } }
 };
 </script>
-<?= $pageHead ?>
+<?php echo $pageHead; ?>
 </head>
-<body <?= $bodyAttrs ?>>
+<body <?php echo $bodyAttrs; ?>>
