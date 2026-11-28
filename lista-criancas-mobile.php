@@ -82,7 +82,7 @@ include __DIR__ . '/includes/header.php'; ?>
 </div>
 </div>
 <!-- Action Button -->
-<a class="w-full h-12 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all" data-path="crianca-sofia" href="#">
+<a class="w-full h-12 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all" data-path="crianca-sofia" href="perfil-crianca-detalhe.php">
 <span>Ver Perfil &amp; Cuidados</span>
 <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
 </a>
@@ -132,7 +132,7 @@ include __DIR__ . '/includes/header.php'; ?>
 </div>
 </div>
 <!-- Action Button -->
-<a class="w-full h-12 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all" data-path="crianca-pedro" href="#">
+<a class="w-full h-12 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all" data-path="crianca-pedro" href="perfil-crianca-detalhe.php">
 <span>Ver Perfil &amp; Cuidados</span>
 <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
 </a>
@@ -221,5 +221,5 @@ include __DIR__ . '/includes/header.php'; ?>
       });
     }
   })();
-</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-4px_16px_rgba(89,77,66,0.06)]" data-active-classes="text-primary-container font-label-lg"><div class="flex justify-around items-center h-16 px-space-xs max-w-md mx-auto"><a class="flex flex-col items-center justify-center flex-1 h-full min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm mt-0.5">Início</span></a><a aria-current="page" class="flex flex-col items-center justify-center flex-1 h-full min-w-[44px] min-h-[44px] transition-colors text-primary-container font-label-lg" data-path="criancas" href="#"><span class="material-symbols-outlined text-[24px]">child_care</span><span class="font-label-sm text-label-sm mt-0.5">Crianças</span></a><a class="flex flex-col items-center justify-center flex-1 h-full min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="rotina" href="#"><span class="material-symbols-outlined text-[24px]">schedule</span><span class="font-label-sm text-label-sm mt-0.5">Rotina</span></a><a class="flex flex-col items-center justify-center flex-1 h-full min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="agenda" href="#"><span class="material-symbols-outlined text-[24px]">calendar_month</span><span class="font-label-sm text-label-sm mt-0.5">Agenda</span></a></div></nav>
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-4px_16px_rgba(89,77,66,0.06)]" data-active-classes="text-primary-container font-label-lg"><div class="flex justify-around items-center h-16 px-space-xs max-w-md mx-auto"><a class="flex flex-col items-center justify-center flex-1 h-full min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="index.php"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm mt-0.5">Início</span></a><a aria-current="page" class="flex flex-col items-center justify-center flex-1 h-full min-w-[44px] min-h-[44px] transition-colors text-primary-container font-label-lg" data-path="criancas" href="lista-criancas-mobile.php"><span class="material-symbols-outlined text-[24px]">child_care</span><span class="font-label-sm text-label-sm mt-0.5">Crianças</span></a><a class="flex flex-col items-center justify-center flex-1 h-full min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="rotina" href="rotina-diaria-mobile.php"><span class="material-symbols-outlined text-[24px]">schedule</span><span class="font-label-sm text-label-sm mt-0.5">Rotina</span></a><a class="flex flex-col items-center justify-center flex-1 h-full min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="agenda" href="agenda-semanal-mobile.php"><span class="material-symbols-outlined text-[24px]">calendar_month</span><span class="font-label-sm text-label-sm mt-0.5">Agenda</span></a></div></nav>
 <?php include __DIR__ . '/includes/footer.php'; ?>
