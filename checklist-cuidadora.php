@@ -93,9 +93,9 @@ include __DIR__ . '/includes/header.php'; ?>
 <button class="w-full min-h-[52px] bg-primary-container text-on-primary font-label-lg text-label-lg rounded-[14px] shadow-sm flex items-center justify-center gap-space-xs transition-all duration-150 active:scale-[0.98] active:bg-primary" id="submitButton" type="submit">
 <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
 <span>Entrar no Cuidar+</span>
-<a href="cadastro-cuidadora.php" class="text-center text-sm font-semibold text-primary py-1">Não tem conta? Criar acesso</a>
 <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
 </button>
+<a href="cadastro-cuidadora.php" class="block text-center text-sm font-semibold text-primary py-2">Não tem conta? Criar acesso</a>
 </form>
 <!-- Security & Encryption Shield Card -->
 <div class="bg-surface-container-low rounded-xl p-space-sm flex items-start gap-space-sm">
