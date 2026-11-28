@@ -14,7 +14,7 @@ include __DIR__ . '/includes/header.php'; ?>
 <span class="material-symbols-outlined text-[20px]">arrow_back</span>
 <span>Voltar para Lista</span>
 </button>
-<button class="h-11 px-space-md flex items-center gap-space-xs rounded-full bg-surface-container-high text-primary hover:bg-surface-container-highest transition-transform active:scale-95 text-label-md font-label-md" type="button">
+<button class="h-11 px-space-md flex items-center gap-space-xs rounded-full bg-surface-container-high text-primary hover:bg-surface-container-highest transition-transform active:scale-95 text-label-md font-label-md" type="button" onclick="location.href='perfil-crianca.php'">
 <span class="material-symbols-outlined text-[18px]">edit</span>
 <span>Editar Cadastro</span>
 </button>
@@ -113,7 +113,7 @@ include __DIR__ . '/includes/header.php'; ?>
 <span>Saúde &amp; Remédios</span>
 </button>
 <button aria-selected="false" class="h-10 px-space-md rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md flex items-center gap-1.5 hover:bg-surface-container-highest transition-colors" role="tab" type="button">
-<span class="material-symbols-outlined text-[18px]">fitbit_jumping_jacks</span>
+<span class="material-symbols-outlined text-[18px]">contacts</span>
 <span>Contatos</span>
 </button>
 <button aria-selected="false" class="h-10 px-space-md rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md flex items-center gap-1.5 hover:bg-surface-container-highest transition-colors" role="tab" type="button">
