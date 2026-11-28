@@ -1,3 +1,4 @@
+<?php require __DIR__ . '/includes/auth.php'; exigir_login(); ?>
 <?php
 $itens = [
   ['icone' => '🏠', 'titulo' => 'Painel inicial',      'desc' => 'Visão geral do dia',             'url' => 'painel-inicio-mobile.php'],
@@ -34,6 +35,11 @@ $itens = [
 <link rel="icon" type="image/png" href="assets/logo-cuidar-mais.png">
 </head>
 <body>
+<div style="max-width:760px;margin:0 auto 14px;display:flex;justify-content:flex-end;align-items:center;gap:10px">
+  <span style="color:#6d7979;font-size:13px">Olá, <?php echo htmlspecialchars($_SESSION['usuario_nome'] ?? ''); ?></span>
+  <a href="logout.php" style="color:#006a6a;font-weight:700;font-size:13px;text-decoration:none;border:1px solid #e0dcd6;border-radius:999px;padding:6px 14px">Sair</a>
+</div>
+
   <div class="topo">
     <img src="assets/logo-cuidar-mais.png" alt="Cuidar+">
     <h1>Bem-vinda ao Cuidar+</h1>

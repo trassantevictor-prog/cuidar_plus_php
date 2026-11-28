@@ -1,3 +1,4 @@
+<?php require __DIR__ . '/includes/auth.php'; exigir_login(); ?>
 <?php
 $paginas = glob(__DIR__ . '/*.php');
 sort($paginas);

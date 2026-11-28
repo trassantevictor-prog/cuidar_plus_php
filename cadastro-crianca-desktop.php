@@ -1,3 +1,4 @@
+<?php require __DIR__ . '/includes/auth.php'; exigir_login(); ?>
 <?php
 $pageTitle = 'Cuidar+';
 $bodyAttrs = 'class="bg-surface font-body-md text-body-md text-on-surface antialiased"';
