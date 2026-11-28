@@ -20,6 +20,7 @@ function db_connect(): PDO {
             PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
             PDO::ATTR_EMULATE_PREPARES   => false,
+            PDO::MYSQL_ATTR_SSL_CA => '/etc/ssl/certs/ca-certificates.crt',
         ]);
     } catch (PDOException $e) {
         error_log('Erro DB: ' . $e->getMessage()); // detalhe fica so no log, nunca na resposta
