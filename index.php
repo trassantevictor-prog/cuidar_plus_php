@@ -31,6 +31,7 @@ $itens = [
   .titulo{color:#231a11;font-weight:800;font-size:15px}
   .desc{color:#6d7979;font-size:13px;margin-top:2px}
 </style>
+<link rel="icon" type="image/png" href="assets/logo-cuidar-mais.png">
 </head>
 <body>
   <div class="topo">
