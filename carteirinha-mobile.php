@@ -115,7 +115,7 @@ include __DIR__ . '/includes/header.php'; ?>
 <span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
 <span>Baixar PDF</span>
 </button>
-<button class="flex items-center justify-center gap-1.5 h-11 px-3 rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md transition-all shadow-sm active:scale-98">
+<button class="flex items-center justify-center gap-1.5 h-11 px-3 rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md transition-all shadow-sm active:scale-98" onclick="window.location.href='registrar-dose-desktop.php'">
 <span class="material-symbols-outlined text-[18px]">add_circle</span>
 <span>Registrar Dose</span>
 </button>

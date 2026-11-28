@@ -305,7 +305,7 @@ include __DIR__ . '/includes/header.php'; ?>
 <button class="flex-1 sm:flex-initial h-12 px-space-lg rounded-xl bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md font-bold transition-all text-center" id="cancel-btn" type="button">
               Cancelar
             </button>
-<button class="flex-1 sm:flex-initial h-12 px-space-xl rounded-xl bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-bold shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-space-xs active:scale-95" id="submit-btn" type="button">
+<button class="flex-1 sm:flex-initial h-12 px-space-xl rounded-xl bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-bold shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-space-xs active:scale-95" id="submit-btn" type="button" onclick="window.location.href='agenda-semanal-desktop.php'">
 <span class="material-symbols-outlined text-[20px]">add_task</span>
               Salvar na Agenda
             </button>

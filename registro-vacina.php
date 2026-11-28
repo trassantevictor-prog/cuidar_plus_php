@@ -177,7 +177,7 @@ include __DIR__ . '/includes/header.php'; ?>
 <span>🩹</span>
 <span>Curativo braço esq.</span>
 </button>
-<button class="reaction-pill h-10 px-3 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold flex items-center gap-1.5 active:scale-95 transition-transform" type="button">
+<button class="reaction-pill h-10 px-3 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold flex items-center gap-1.5 active:scale-95 transition-transform" type="button" onclick="window.location.href='afericao-temperatura.php'">
 <span>🤒</span>
 <span>Febre baixa</span>
 </button>

@@ -160,7 +160,7 @@ include __DIR__ . '/includes/header.php'; ?>
 <!-- Tags de Seleção Rápida -->
 <div class="flex items-center gap-space-xs flex-wrap pt-space-xs">
 <span class="font-label-sm text-label-sm text-on-surface-variant">Sugestões rápidas:</span>
-<button class="px-2.5 py-1 rounded-full bg-surface-container-high hover:bg-primary/10 hover:text-primary text-on-surface font-label-sm text-label-sm transition-colors" type="button">Febre Amarela</button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container-high hover:bg-primary/10 hover:text-primary text-on-surface font-label-sm text-label-sm transition-colors" type="button" onclick="window.location.href='afericao-temperatura.php'">Febre Amarela</button>
 <button class="px-2.5 py-1 rounded-full bg-surface-container-high hover:bg-primary/10 hover:text-primary text-on-surface font-label-sm text-label-sm transition-colors" type="button">DTPa Infantil</button>
 <button class="px-2.5 py-1 rounded-full bg-surface-container-high hover:bg-primary/10 hover:text-primary text-on-surface font-label-sm text-label-sm transition-colors" type="button">Varicela</button>
 <button class="px-2.5 py-1 rounded-full bg-surface-container-high hover:bg-primary/10 hover:text-primary text-on-surface font-label-sm text-label-sm transition-colors" type="button">Meningocócica ACWY</button>
@@ -298,7 +298,7 @@ include __DIR__ . '/includes/header.php'; ?>
 <button aria-label="Visualizar em tela cheia" class="w-8 h-8 rounded-lg hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-colors" type="button">
 <span class="material-symbols-outlined text-[18px]">fullscreen</span>
 </button>
-<button aria-label="Remover comprovante" class="w-8 h-8 rounded-lg hover:bg-error-container text-error flex items-center justify-center transition-colors" type="button">
+<button aria-label="Remover comprovante" class="w-8 h-8 rounded-lg hover:bg-error-container text-error flex items-center justify-center transition-colors" type="button" onclick="window.location.href='comprovante-dose.php'">
 <span class="material-symbols-outlined text-[18px]">delete</span>
 </button>
 </div>

@@ -235,7 +235,7 @@ include __DIR__ . '/includes/header.php'; ?>
 </div>
 <div class="fixed bottom-20 inset-x-0 z-40 px-margin pointer-events-none">
 <div class="max-w-md mx-auto flex justify-end">
-<button class="pointer-events-auto flex items-center gap-2 bg-primary-container text-on-primary font-label-lg text-label-lg px-5 py-3.5 rounded-xl shadow-lg active:scale-95 transition-transform min-h-[48px]" id="btn-novo-compromisso" type="button">
+<button class="pointer-events-auto flex items-center gap-2 bg-primary-container text-on-primary font-label-lg text-label-lg px-5 py-3.5 rounded-xl shadow-lg active:scale-95 transition-transform min-h-[48px]" id="btn-novo-compromisso" type="button" onclick="window.location.href='novo-compromisso-desktop.php'">
 <span class="material-symbols-outlined text-[22px]">add</span>
 <span>Novo Compromisso</span>
 </button>

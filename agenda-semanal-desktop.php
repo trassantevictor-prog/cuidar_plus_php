@@ -41,7 +41,7 @@ include __DIR__ . '/includes/header.php'; ?>
 <span class="material-symbols-outlined text-[20px]">file_download</span>
           Exportar Agenda
         </button>
-<button class="h-12 px-space-lg bg-primary hover:bg-[#238A8A] text-on-primary font-label-md text-label-md rounded-xl flex items-center gap-space-xs shadow-md transition-all active:scale-[0.98]" id="btnNovoCompromisso" type="button">
+<button class="h-12 px-space-lg bg-primary hover:bg-[#238A8A] text-on-primary font-label-md text-label-md rounded-xl flex items-center gap-space-xs shadow-md transition-all active:scale-[0.98]" id="btnNovoCompromisso" type="button" onclick="window.location.href='novo-compromisso-desktop.php'">
 <span class="material-symbols-outlined text-[20px]">add</span>
           Novo Compromisso
         </button>

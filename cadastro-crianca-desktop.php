@@ -38,7 +38,7 @@ include __DIR__ . '/includes/header.php'; ?>
 <span class="material-symbols-outlined text-[20px] text-outline">save</span>
         Salvar Rascunho
       </button>
-<button class="h-12 px-space-md rounded-xl bg-surface-container-lowest text-on-surface hover:bg-surface-container-high font-label-md text-label-md flex items-center gap-2 transition-all shadow-sm active:scale-95" type="button">
+<button class="h-12 px-space-md rounded-xl bg-surface-container-lowest text-on-surface hover:bg-surface-container-high font-label-md text-label-md flex items-center gap-2 transition-all shadow-sm active:scale-95" type="button" onclick="window.print()">
 <span class="material-symbols-outlined text-[20px] text-secondary">picture_as_pdf</span>
         Exportar Ficha em PDF
       </button>
@@ -310,7 +310,7 @@ include __DIR__ . '/includes/header.php'; ?>
 <p class="font-body-sm text-[11px] text-on-surface-variant">Bolso lateral direito da mochila com trava térmica. Validade: 11/2025.</p>
 </div>
 </div>
-<button class="w-full h-10 rounded-xl bg-tertiary text-on-tertiary font-label-sm text-label-sm font-bold flex items-center justify-center gap-1.5 hover:bg-tertiary/90 transition-all shadow-sm" type="button">
+<button class="w-full h-10 rounded-xl bg-tertiary text-on-tertiary font-label-sm text-label-sm font-bold flex items-center justify-center gap-1.5 hover:bg-tertiary/90 transition-all shadow-sm" type="button" onclick="window.location.href='prescricao-conduta.php'">
 <span class="material-symbols-outlined text-[18px]">e911_emergency</span>
           Ver Protocolo de Choque
         </button>
@@ -439,7 +439,7 @@ include __DIR__ . '/includes/header.php'; ?>
 </div>
 </div>
 <div class="flex items-center gap-space-sm w-full md:w-auto justify-end">
-<button class="px-space-md py-2.5 rounded-xl bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors" type="button">
+<button class="px-space-md py-2.5 rounded-xl bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors" type="button" onclick="window.location.href='perfil-crianca.php'">
         Pré-visualizar Perfil Completo
       </button>
 <button class="px-space-md py-2.5 rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary/90 shadow-sm flex items-center gap-1.5 transition-all" type="button">
