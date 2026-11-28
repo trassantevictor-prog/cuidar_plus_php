@@ -167,7 +167,7 @@ include __DIR__ . '/includes/header.php'; ?>
 </div>
 </div>
 <!-- Botão Rápido + Cadastrar -->
-<button class="shrink-0 w-36 bg-surface-container-low hover:bg-surface-container-high transition-colors rounded-xl p-space-md flex flex-col items-center justify-center text-center gap-2 group min-h-[44px]" type="button">
+<button class="shrink-0 w-36 bg-surface-container-low hover:bg-surface-container-high transition-colors rounded-xl p-space-md flex flex-col items-center justify-center text-center gap-2 group min-h-[44px]" type="button" onclick="window.location.href='cadastro-crianca-desktop.php'">
 <div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center group-hover:scale-105 transition-transform">
 <span class="material-symbols-outlined text-[24px]">add</span>
 </div>
@@ -180,7 +180,7 @@ include __DIR__ . '/includes/header.php'; ?>
 <h2 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Ações Rápidas</h2>
 <div class="grid grid-cols-3 gap-space-sm">
 <!-- Atalho 1: Checklist de Hoje -->
-<button class="bg-surface-container-lowest hover:bg-surface-container-low transition-colors rounded-xl p-space-sm flex flex-col items-center text-center justify-center min-h-[84px] shadow-sm relative active:scale-95" type="button">
+<button class="bg-surface-container-lowest hover:bg-surface-container-low transition-colors rounded-xl p-space-sm flex flex-col items-center text-center justify-center min-h-[84px] shadow-sm relative active:scale-95" type="button" onclick="window.location.href='rotina-diaria-mobile.php'">
 <span class="absolute top-2 right-2 w-5 h-5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px] flex items-center justify-center font-bold">7</span>
 <div class="w-10 h-10 rounded-full bg-primary-fixed/30 text-primary flex items-center justify-center mb-1">
 <span class="material-symbols-outlined text-[22px]">checklist</span>
@@ -188,14 +188,14 @@ include __DIR__ . '/includes/header.php'; ?>
 <span class="font-label-sm text-label-sm text-on-surface font-bold leading-tight">Checklist de Hoje</span>
 </button>
 <!-- Atalho 2: Adicionar Criança -->
-<button class="bg-surface-container-lowest hover:bg-surface-container-low transition-colors rounded-xl p-space-sm flex flex-col items-center text-center justify-center min-h-[84px] shadow-sm active:scale-95" type="button">
+<button class="bg-surface-container-lowest hover:bg-surface-container-low transition-colors rounded-xl p-space-sm flex flex-col items-center text-center justify-center min-h-[84px] shadow-sm active:scale-95" type="button" onclick="window.location.href='cadastro-crianca-desktop.php'">
 <div class="w-10 h-10 rounded-full bg-secondary-fixed/50 text-secondary flex items-center justify-center mb-1">
 <span class="material-symbols-outlined text-[22px]">person_add</span>
 </div>
 <span class="font-label-sm text-label-sm text-on-surface font-bold leading-tight">Adicionar Criança</span>
 </button>
 <!-- Atalho 3: Nova Atividade -->
-<button class="bg-primary text-on-primary hover:bg-on-primary-fixed-variant transition-colors rounded-xl p-space-sm flex flex-col items-center text-center justify-center min-h-[84px] shadow-sm active:scale-95" type="button">
+<button class="bg-primary text-on-primary hover:bg-on-primary-fixed-variant transition-colors rounded-xl p-space-sm flex flex-col items-center text-center justify-center min-h-[84px] shadow-sm active:scale-95" type="button" onclick="window.location.href='rotina-diaria-mobile.php'">
 <div class="w-10 h-10 rounded-full bg-on-primary/20 text-on-primary flex items-center justify-center mb-1">
 <span class="material-symbols-outlined text-[22px]">add_circle</span>
 </div>

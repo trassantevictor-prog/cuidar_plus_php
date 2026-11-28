@@ -55,7 +55,7 @@ include __DIR__ . '/includes/header.php'; ?>
 </div>
 </button>
 <!-- Add child profile button -->
-<button aria-label="Adicionar outra criança" class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:text-primary shadow-sm flex-shrink-0" type="button">
+<button aria-label="Adicionar outra criança" class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:text-primary shadow-sm flex-shrink-0" type="button" onclick="window.location.href='cadastro-crianca-desktop.php'">
 <span class="material-symbols-outlined text-[20px]">add</span>
 </button>
 </div>
@@ -133,9 +133,9 @@ include __DIR__ . '/includes/header.php'; ?>
 </div>
 </div>
 <div class="flex flex-col items-end">
-<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-[11px] font-bold">
+<a href="rotina-tempo-real-mobile.php" class="shrink-0"><span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-[11px] font-bold">
           Em dia
-        </span>
+        </span></a>
 </div>
 </div>
 </section>

@@ -58,7 +58,7 @@ include __DIR__ . '/includes/header.php'; ?>
             </span>
 </div>
 </div>
-<button aria-label="Ações rápidas para Sofia" class="text-on-surface-variant hover:text-on-surface min-w-[44px] min-h-[44px] flex items-center justify-center -mr-2 -mt-2" type="button">
+<button aria-label="Ações rápidas para Sofia" class="text-on-surface-variant hover:text-on-surface min-w-[44px] min-h-[44px] flex items-center justify-center -mr-2 -mt-2" type="button" onclick="window.location.href='perfil-crianca.php'">
 <span class="material-symbols-outlined text-[20px]">more_vert</span>
 </button>
 </div>
@@ -108,7 +108,7 @@ include __DIR__ . '/includes/header.php'; ?>
             </span>
 </div>
 </div>
-<button aria-label="Ações rápidas para Pedro" class="text-on-surface-variant hover:text-on-surface min-w-[44px] min-h-[44px] flex items-center justify-center -mr-2 -mt-2" type="button">
+<button aria-label="Ações rápidas para Pedro" class="text-on-surface-variant hover:text-on-surface min-w-[44px] min-h-[44px] flex items-center justify-center -mr-2 -mt-2" type="button" onclick="window.location.href='perfil-crianca.php'">
 <span class="material-symbols-outlined text-[20px]">more_vert</span>
 </button>
 </div>
@@ -154,7 +154,7 @@ include __DIR__ . '/includes/header.php'; ?>
 </section>
 <!-- Floating Action Button (FAB) for Quick Addition -->
 <aside class="fixed bottom-20 right-4 z-40">
-<a aria-label="Adicionar nova criança" class="flex items-center gap-2 bg-primary-container hover:bg-primary text-on-primary pl-4 pr-5 h-14 rounded-full shadow-lg shadow-primary-container/30 transition-transform active:scale-95 min-h-[48px]" data-path="cadastrar-crianca" href="#">
+<a aria-label="Adicionar nova criança" class="flex items-center gap-2 bg-primary-container hover:bg-primary text-on-primary pl-4 pr-5 h-14 rounded-full shadow-lg shadow-primary-container/30 transition-transform active:scale-95 min-h-[48px]" data-path="cadastrar-crianca" href="cadastro-crianca-desktop.php">
 <span class="material-symbols-outlined text-[26px]">add</span>
 <span class="font-label-lg text-label-lg font-bold tracking-wide">Adicionar Criança</span>
 </a>
