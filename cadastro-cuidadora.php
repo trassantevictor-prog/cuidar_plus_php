@@ -1,4 +1,4 @@
-<?php require __DIR__ . '/includes/auth.php'; exigir_admin(); ?>
+<?php require __DIR__ . '/includes/auth.php'; ?>
 <?php
 $pageTitle = 'Criar conta — Cuidar+';
 $bodyAttrs = 'class="bg-background text-on-surface font-body antialiased flex flex-col min-h-screen"';
