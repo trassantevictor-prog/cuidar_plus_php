@@ -5,11 +5,6 @@ require __DIR__ . '/../config/database.php';
 
 header('Content-Type: application/json; charset=utf-8');
 
-if (!isset($_SESSION['usuario_id']) || ($_SESSION['usuario_tipo'] ?? '') !== 'admin') {
-    http_response_code(403);
-    exit(json_encode(['ok' => false, 'erro' => 'Apenas administradores logados podem criar contas.']));
-}
-
 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
     http_response_code(405);
     exit(json_encode(['ok' => false, 'erro' => 'Metodo nao permitido.']));
