@@ -55,12 +55,15 @@ include __DIR__ . '/includes/header.php'; ?>
 <form class="flex flex-col gap-space-md" id="loginForm" onsubmit="event.preventDefault(); handleLoginSubmit();">
 <!-- Input: E-mail -->
 <div class="flex flex-col gap-1.5">
-<label class="font-label-md text-label-md text-on-surface flex items-center justify-between" for="emailInput">
+<div class="grid grid-cols-[1fr_auto_1fr] items-center gap-1"><label class="font-label-md text-label-md text-on-surface flex items-center justify-between" for="emailInput">
 <span>E-mail cadastrado</span>
 <span class="font-label-sm text-label-sm text-primary hidden flex items-center gap-0.5" id="emailFormatHint">
 <span class="material-symbols-outlined text-[14px]">check_circle</span> Válido
             </span>
 </label>
+<a href="cadastro-cuidadora.php" class="font-label-sm text-label-sm font-bold text-primary whitespace-nowrap px-1">Não tem conta? Criar acesso</a>
+<span aria-hidden="true"></span>
+</div>
 <div class="relative flex items-center">
 <span class="material-symbols-outlined absolute left-3.5 text-[22px] text-outline pointer-events-none transition-colors duration-200" id="emailIcon">mail</span>
 <input autocomplete="email" class="w-full h-12 pl-11 pr-4 bg-surface-container-lowest rounded-[14px] text-on-surface font-body-md text-body-md placeholder:text-outline-variant outline-none bg-surface-container-low transition-all duration-200 focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#2BA5A5]" id="emailInput" inputmode="email" name="email" placeholder="ex: claudia.cuidadora@email.com" required="" type="email">
@@ -95,7 +98,6 @@ include __DIR__ . '/includes/header.php'; ?>
 <span>Entrar no Cuidar+</span>
 <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
 </button>
-<a href="cadastro-cuidadora.php" class="block text-center text-sm font-semibold text-primary py-2">Não tem conta? Criar acesso</a>
 </form>
 <!-- Security & Encryption Shield Card -->
 <div class="bg-surface-container-low rounded-xl p-space-sm flex items-start gap-space-sm">
